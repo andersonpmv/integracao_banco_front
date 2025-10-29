@@ -1,4 +1,4 @@
-import { supabase } from '../../../supabaseClient.js';
+import { supabase } from '../../../supabaseClient.js'; //Chamando o banco
 
 // Preview da foto do aluno
 const fotoInput = document.getElementById('foto');
@@ -40,3 +40,4 @@ document.getElementById('cadastroForm').addEventListener('submit', async (e) => 
   e.preventDefault();
   await cadastrarAluno();
 });
+
